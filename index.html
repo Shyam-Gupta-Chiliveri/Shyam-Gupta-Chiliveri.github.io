@@ -11,12 +11,12 @@
 <meta property="og:image"       content="https://shyam-gupta-chiliveri.github.io/preview.png" />
 <meta name="description"        content="AI Engineer, Data Scientist & Data Analyst specialising in LLM Agents, Knowledge Graphs, RAG, NLP and AI-powered Materials Science. Open to Data Science, AI Engineering, GenAI and Data Analyst roles." />
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
 <style>
 :root{
   --bg:#05070f;--surface:#0d1117;--surface2:#161b27;
   --border:rgba(99,179,237,.12);--border2:rgba(99,179,237,.25);
-  --text:#e2e8f0;--muted:#718096;--dim:#4a5568;
+  --text:#e2e8f0;--muted:#94a3b8;--dim:#64748b;
   --blue:#63b3ed;--green:#68d391;--purple:#b794f4;
   --orange:#f6ad55;--cyan:#76e4f7;--red:#fc8181;--pink:#f687b3;
 }
@@ -45,13 +45,13 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:cen
 .hero-status{display:inline-flex;align-items:center;gap:.5rem;font-family:'JetBrains Mono',monospace;font-size:.72rem;color:var(--green);background:rgba(104,211,145,.07);border:1px solid rgba(104,211,145,.2);border-radius:20px;padding:.3rem .9rem;margin-bottom:2rem}
 .hero-status::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--green);animation:blink 2s infinite}
 @keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
-.hero-name{font-size:clamp(2.4rem,6vw,4.2rem);font-weight:700;line-height:1.08;margin-bottom:.8rem;letter-spacing:-.02em}
-.hero-name .accent{color:var(--blue)}
+.hero-name{font-size:clamp(2.4rem,6vw,4.2rem);font-weight:700;line-height:1.08;margin-bottom:.8rem;letter-spacing:-.02em;font-family:'DM Serif Display',serif}
+.hero-name .accent{color:var(--blue);font-style:italic;font-family:'DM Serif Display',serif}
 .hero-role{font-family:'JetBrains Mono',monospace;font-size:clamp(.78rem,1.3vw,.92rem);color:var(--muted);margin-bottom:1.6rem;letter-spacing:.02em;line-height:1.6}
 .hero-role .hl{color:var(--purple)}.hero-role .hl2{color:var(--cyan)}.hero-role .hl3{color:var(--muted)}
 .hero-desc{font-size:1rem;color:var(--muted);max-width:580px;line-height:1.75;margin-bottom:2.4rem;font-weight:300}
 .hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:2.4rem}
-.htag{font-family:'JetBrains Mono',monospace;font-size:.67rem;padding:.3rem .75rem;border:1px solid var(--border);border-radius:3px;color:var(--dim);letter-spacing:.04em;transition:all .2s}
+.htag{font-family:'JetBrains Mono',monospace;font-size:.67rem;padding:.3rem .75rem;border:1px solid var(--border2);border-radius:3px;color:#94a3b8;letter-spacing:.04em;transition:all .2s}
 .htag:hover{border-color:var(--blue);color:var(--blue)}
 .hero-btns{display:flex;gap:1rem;flex-wrap:wrap}
 .btn-prim{font-size:.85rem;font-weight:500;padding:.75rem 1.8rem;background:var(--blue);color:#05070f;border-radius:4px;text-decoration:none;transition:all .2s;cursor:pointer;border:none}
@@ -127,11 +127,11 @@ section{padding:3.5rem 3rem}
 .proj-link{font-family:'JetBrains Mono',monospace;font-size:.63rem;color:var(--muted);text-decoration:none;border:1px solid var(--border);padding:.2rem .6rem;border-radius:3px;transition:all .2s;white-space:nowrap}
 .proj-link:hover{color:var(--blue);border-color:var(--blue)}
 .proj-name{font-size:.96rem;font-weight:600;color:var(--text);line-height:1.35;margin-bottom:.6rem}
-.proj-desc{font-size:.82rem;color:var(--muted);line-height:1.7;margin-bottom:1rem;flex:1}
+.proj-desc{font-size:.82rem;color:#94a3b8;line-height:1.7;margin-bottom:1rem;flex:1}
 .proj-metrics{display:flex;flex-wrap:wrap;gap:.45rem;margin-bottom:1rem}
 .metric{font-family:'JetBrains Mono',monospace;font-size:.66rem;color:var(--green);background:rgba(104,211,145,.07);border:1px solid rgba(104,211,145,.15);padding:.2rem .6rem;border-radius:3px}
 .proj-stack{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:auto}
-.stag{font-family:'JetBrains Mono',monospace;font-size:.61rem;color:var(--dim);padding:.15rem .5rem;border:1px solid var(--border);border-radius:2px}
+.stag{font-family:'JetBrains Mono',monospace;font-size:.61rem;color:#94a3b8;padding:.15rem .5rem;border:1px solid rgba(99,179,237,.2);border-radius:2px}
 
 /* EXPERIENCE TIMELINE */
 #experience{background:var(--bg)}
@@ -291,18 +291,18 @@ footer a:hover{color:var(--muted)}
         </div>
       </div>
       <div class="cert-list">
-        <a class="cert-item" href="https://www.linkedin.com/learning/certificates/bf813f759586847d61cf1df210901ac9a55d682cfa5f84be8542b97338c0c2e0" target="_blank"><div class="cert-dot"></div><div><div class="cert-name">AWS Certified Generative AI Developer (AIP-C01) ↗</div><div class="cert-org">Amazon Web Services</div></div></a>
+        <a class="cert-item" href="https://www.linkedin.com/learning/certificates/bf813f759586847d61cf1df210901ac9a55d682cfa5f84be8542b97338c0c2e0" target="_blank"><div class="cert-dot"></div><div><div class="cert-name">AWS Certified Generative AI Developer (AIP-C01)</div><div class="cert-org">Amazon Web Services</div></div></a>
         <div class="cert-item"><div class="cert-dot"></div><div><div class="cert-name">Azure DP-900 Data Fundamentals <span class="cert-badge">In Progress</span></div><div class="cert-org">Microsoft · WBS Coding School</div></div></div>
-        <a class="cert-item" href="https://www.credly.com/badges/f18fb947-4a93-4535-b5d0-53e4d939cc37/linked_in_profile" target="_blank"><div class="cert-dot"></div><div><div class="cert-name">PCEP — Certified Python Programmer ↗</div><div class="cert-org">Python Institute</div></div></a>
+        <a class="cert-item" href="https://www.credly.com/badges/f18fb947-4a93-4535-b5d0-53e4d939cc37/linked_in_profile" target="_blank"><div class="cert-dot"></div><div><div class="cert-name">PCEP — Certified Python Programmer</div><div class="cert-org">Python Institute</div></div></a>
         <div class="cert-item"><div class="cert-dot"></div><div><div class="cert-name">Scikit-learn Associate Practitioner <span class="cert-badge">In Progress</span></div><div class="cert-org">WBS Coding School</div></div></div>
-        <a class="cert-item" href="https://www.credential.net/088a0325-c93a-4deb-8422-69609f31d373#acc.AeFWx2KQ" target="_blank"><div class="cert-dot"></div><div><div class="cert-name">Data Science &amp; ML Certification ↗</div><div class="cert-org">Ironhack Berlin · 2025</div></div></a>
-        <a class="cert-item" href="https://www.linkedin.com/learning/certificates/fe3751b24878eccde60e0dfd4925b31e48fbe744da12d9592c41ce74e833b06f" target="_blank"><div class="cert-dot"></div><div><div class="cert-name">ML with SageMaker — Pearson ↗</div><div class="cert-org">Amazon / Pearson</div></div></a>
-        <a class="cert-item" href="https://www.linkedin.com/learning/certificates/0ac2149e301578c5503fb6af4947e1659a8e6bbb8d4182084360c93afcb98f26" target="_blank"><div class="cert-dot"></div><div><div class="cert-name">Career Essentials in Generative AI ↗</div><div class="cert-org">Microsoft &amp; LinkedIn</div></div></a>
-        <a class="cert-item" href="https://www.linkedin.com/learning/certificates/e81cba1922232a2a4a1ddf693850beeecf60392c974d516d342cbe50ecd7841f" target="_blank"><div class="cert-dot"></div><div><div class="cert-name">Six Sigma Black Belt ↗</div><div class="cert-org">Quality Engineering Certification</div></div></a>
+        <a class="cert-item" href="https://www.credential.net/088a0325-c93a-4deb-8422-69609f31d373#acc.AeFWx2KQ" target="_blank"><div class="cert-dot"></div><div><div class="cert-name">Data Science &amp; ML Certification</div><div class="cert-org">Ironhack Berlin · 2025</div></div></a>
+        <a class="cert-item" href="https://www.linkedin.com/learning/certificates/fe3751b24878eccde60e0dfd4925b31e48fbe744da12d9592c41ce74e833b06f" target="_blank"><div class="cert-dot"></div><div><div class="cert-name">ML with SageMaker — Pearson</div><div class="cert-org">Amazon / Pearson</div></div></a>
+        <a class="cert-item" href="https://www.linkedin.com/learning/certificates/0ac2149e301578c5503fb6af4947e1659a8e6bbb8d4182084360c93afcb98f26" target="_blank"><div class="cert-dot"></div><div><div class="cert-name">Career Essentials in Generative AI</div><div class="cert-org">Microsoft &amp; LinkedIn</div></div></a>
+        <a class="cert-item" href="https://www.linkedin.com/learning/certificates/e81cba1922232a2a4a1ddf693850beeecf60392c974d516d342cbe50ecd7841f" target="_blank"><div class="cert-dot"></div><div><div class="cert-name">Six Sigma Black Belt</div><div class="cert-org">Quality Engineering Certification</div></div></a>
 
 
 
-        <a class="cert-item" href="https://badger.learning.sap.com/verify/xigup-gaton-leloc-cipag-fanek" target="_blank"><div class="cert-dot"></div><div><div class="cert-name">SAP S/4HANA ↗</div><div class="cert-org">SAP Learning</div></div></a>
+        <a class="cert-item" href="https://badger.learning.sap.com/verify/xigup-gaton-leloc-cipag-fanek" target="_blank"><div class="cert-dot"></div><div><div class="cert-name">SAP S/4HANA</div><div class="cert-org">SAP Learning</div></div></a>
       </div>
     </div>
   </div>
