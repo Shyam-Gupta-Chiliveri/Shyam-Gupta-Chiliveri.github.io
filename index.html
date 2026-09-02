@@ -50,6 +50,10 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:cen
 .hero-role{font-family:'JetBrains Mono',monospace;font-size:clamp(.78rem,1.3vw,.92rem);color:var(--muted);margin-bottom:1.6rem;letter-spacing:.02em;line-height:1.6}
 .hero-role .hl{color:var(--purple)}.hero-role .hl2{color:var(--cyan)}.hero-role .hl3{color:var(--muted)}
 .hero-desc{font-size:1rem;color:var(--muted);max-width:580px;line-height:1.75;margin-bottom:2.4rem;font-weight:300}
+.hero-tagline{margin-bottom:2rem;max-width:580px}
+.tagline-main{font-family:'Inter',sans-serif;font-size:clamp(.9rem,2.8vw,1.8rem);font-weight:700;letter-spacing:-.02em;line-height:1.4;margin-bottom:.5rem;background:linear-gradient(90deg,#e2e8f0,#63b3ed);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;white-space:nowrap}
+.hero-tagline{margin-bottom:2rem;max-width:100%}
+.tagline-sub{font-size:.95rem;color:#94a3b8;font-weight:300;line-height:1.6}
 .hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:2.4rem}
 .htag{font-family:'JetBrains Mono',monospace;font-size:.67rem;padding:.3rem .75rem;border:1px solid var(--border2);border-radius:3px;color:#94a3b8;letter-spacing:.04em;transition:all .2s}
 .htag:hover{border-color:var(--blue);color:var(--blue)}
@@ -240,9 +244,10 @@ footer a:hover{color:var(--muted)}
     <div class="hero-role">
       <span class="hl">AI Engineer</span> · <span class="hl">Data Scientist</span> · <span class="hl2">GenAI / LLM Agents</span> · <span class="hl2">Materials AI</span> · <span class="hl3">Data Analyst</span>
     </div>
-    <p class="hero-desc">
-      M.Sc. Materials Science (TU Bergakademie Freiberg) · 7+ years building production AI — LLM agents, knowledge graphs, RAG pipelines, NLP, deep learning, and end-to-end data analytics. Python · PyTorch · LangChain · SQL · BigQuery · AWS · Docker.
-    </p>
+    <div class="hero-tagline">
+      <p class="tagline-main">I bridge the gap between science and artificial intelligence.</p>
+
+    </div>
     <div class="hero-tags">
       <span class="htag">LangChain · RAG</span>
       <span class="htag">LLM Agents</span>
